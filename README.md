@@ -6,8 +6,8 @@
 
 I'm a Full-Stack developper. I'm passionate about coding, open source, and building meaningful software that improves the lives of those around me.
 
-🌍 Based in Switzerland/France   
-⚡ Student 42 Lausanne
+🌍 Based in Switzerland   
+⚡ 42 Lausanne
 
 ## Some of the technologies I use
 ```diff
